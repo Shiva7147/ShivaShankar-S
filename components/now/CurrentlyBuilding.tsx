@@ -90,7 +90,7 @@ export function CurrentlyBuilding() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#B98945] font-bold">•</span>
-                <span>Remote opportunities & relocation to Spain</span>
+                <span>Remote opportunities across US, EU &amp; Spain</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#B98945] font-bold">•</span>

@@ -20,7 +20,7 @@ export function ResearchSection() {
           <div className="lg:col-span-8 space-y-4">
             <div className="flex items-center gap-2 text-[#B98945] font-mono text-xs font-bold uppercase tracking-wider">
               <Award className="w-4 h-4 text-[#B98945]" />
-              <span>IEEE IES GENERATIVE AI CHALLENGE — FINALIST PAPER</span>
+              <span>IEEE IES GENERATIVE AI CHALLENGE 2026 — TOP 25 WORLDWIDE FINALIST</span>
             </div>
 
             <h3 className="font-sans font-bold text-2xl text-[#0A2747] leading-snug">

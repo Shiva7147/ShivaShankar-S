@@ -28,7 +28,7 @@ export function About() {
               </p>
 
               <p>
-                I currently build from Bengaluru, India, and I am working toward contributing to ambitious AI teams in Spain and the broader European technology ecosystem.
+                I currently build from Bengaluru, India, working as an AI Evaluator &amp; Researcher at Mercor while partnering with global remote AI teams across the US, Europe, and Spain.
               </p>
             </div>
 

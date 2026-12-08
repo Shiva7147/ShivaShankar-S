@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, Sparkles, Code2, Cpu } from "lucide-react";
+import { ArrowRight, Sparkles, Code2, Cpu, ExternalLink } from "lucide-react";
 import { Project } from "@/data/projects";
 import { SimplifiedVisualFlow } from "./SimplifiedVisualFlow";
 
@@ -49,6 +49,36 @@ export function EditorialProjectItem({ project, isFeatured = false, isDarkTheme 
       whatItDoes: "Connects users with real reviewers who provide personalized voice-note feedback on dating profiles, supported by AI archetype analysis.",
       underTheHood: "RAG knowledge base of dating archetypes, photo composition frameworks, and opener templates backing reviewer feedback workflows.",
       coreTech: ["Next.js", "Python", "Pinecone RAG", "Gemini", "FastAPI"]
+    },
+    "omni-inspect-ai": {
+      whatItIs: "Real-time vision and PCB hardware safety gate (Meta Global AI Hackathon Top 50 Worldwide).",
+      whatItDoes: "Detects fatal solder bridges, reversed capacitors, and rotated ICs before power-on using live camera feeds and CAD netlists.",
+      underTheHood: "Pairs a sub-2ms Edge Isolation Forest circuit breaker with Meta open-weights cloud vision diagnostics on Baseten and Modal.",
+      coreTech: ["Python", "Edge ML", "Meta Vision", "Baseten", "FastAPI"]
+    },
+    "echoes-of-metal": {
+      whatItIs: "Interplanetary telemetry sonification console (NASA Space Apps 2026 Shortlisted).",
+      whatItDoes: "Lets users dial dormant spacecraft like Opportunity and Voyager 1, turning real NASA PDS sensor archives into physical soundscapes.",
+      underTheHood: "Procedural Web Audio API synthesis grounded in NASA PDS archives, JPL HORIZONS ephemeris, and exact speed-of-light D/c delay.",
+      coreTech: ["React 18", "Web Audio API", "NASA PDS", "JPL HORIZONS", "Vite"]
+    },
+    "kalai-pechu": {
+      whatItIs: "Voice-first, zero-keyboard commerce engine for traditional artisans.",
+      whatItDoes: "Turns a 45-second spoken dialect story into ONDC-compliant e-commerce listings, brand copy, and packaging tags in 60 seconds.",
+      underTheHood: "Workshop bandpass filtering (85 Hz - 3.5 kHz), Wispr Flow + Gemini entity extraction, and ONDC RET12 Beckn catalog serialization.",
+      coreTech: ["Next.js", "TypeScript", "Wispr Flow", "Gemini", "ONDC Beckn"]
+    },
+    verity: {
+      whatItIs: "Pre-publication brand governance and compliance platform (CodeZen 2026).",
+      whatItDoes: "Catches regulatory liabilities and brand violations in marketing scripts before publication with zero hallucinated rules.",
+      underTheHood: "Sub-10ms deterministic AST rule scanner paired with a Bitap fuzzy-match citation verifier and 1-click diff remediation.",
+      coreTech: ["Next.js 14", "TypeScript", "AST Parser", "Bitap Match", "Vercel"]
+    },
+    "byzmed-graph": {
+      whatItIs: "Premodern Mediterranean ethnopharmacology knowledge graph (EthnoHack 2026).",
+      whatItDoes: "Bridges ancient and Byzantine medical manuscripts to modern MeSH/ICD-11 disease ontologies and molecular targets.",
+      underTheHood: "FAIR / JSON-LD linked data pipeline resolving pre-Linnaean botanical names and humoral indications to protein target classes.",
+      coreTech: ["JavaScript", "JSON-LD", "FAIR Data", "MeSH / ICD-11", "Knowledge Graphs"]
     }
   };
 
@@ -131,8 +161,8 @@ export function EditorialProjectItem({ project, isFeatured = false, isDarkTheme 
               </div>
             </div>
 
-            {/* Primary Action CTA: VIEW CASE STUDY */}
-            <div className="pt-4">
+            {/* Primary Action CTAs: VIEW CASE STUDY + LIVE DEMO */}
+            <div className="pt-4 flex flex-wrap items-center gap-3">
               <Link
                 href={`/projects/${project.slug}`}
                 className={`inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl font-mono text-xs font-bold uppercase tracking-wider transition-all shadow-sm group ${
@@ -144,6 +174,21 @@ export function EditorialProjectItem({ project, isFeatured = false, isDarkTheme 
                 <span>VIEW CASE STUDY</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
+              {project.demoUrl && (
+                <a
+                  href={project.demoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`inline-flex items-center gap-2 px-5 py-3.5 rounded-xl font-mono text-xs font-bold uppercase tracking-wider border transition-all ${
+                    isDarkTheme
+                      ? "border-[rgba(255,255,255,0.2)] text-[#FFFEFA] hover:border-[#B98945] hover:text-[#B98945]"
+                      : "border-[rgba(10,39,71,0.2)] text-[#0A2747] hover:border-[#B98945] hover:text-[#B98945]"
+                  }`}
+                >
+                  <span>LIVE DEMO</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              )}
             </div>
           </div>
 

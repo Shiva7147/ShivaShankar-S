@@ -21,7 +21,7 @@ export function Hero() {
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#B98945]" />
               </span>
               <span className="text-xs font-mono text-[#0A2747] font-medium">
-                Open to AI Engineering opportunities · Remote / Spain
+                Open to Global Remote AI Engineer Roles · US / EU / Spain
               </span>
             </div>
 
@@ -29,7 +29,7 @@ export function Hero() {
             <div className="eyebrow block">
               <span>AI ENGINEER</span>
               <span className="text-[#5A738E] font-normal">·</span>
-              <span>BENGALURU → SPAIN</span>
+              <span>BENGALURU · GLOBAL REMOTE</span>
             </div>
 
             {/* Headline */}
@@ -39,18 +39,18 @@ export function Hero() {
 
             {/* Main Supporting Paragraph */}
             <p className="text-lead">
-              I design and build production-ready AI systems across LLM agents, retrieval pipelines, voice automation, intelligent workflows, and full-stack applications. My work combines probabilistic AI with deterministic engineering, measurable evaluation, safety guardrails, and real-world deployment.
+              I design and build production-ready AI systems across LangGraph agents, hybrid RAG pipelines, low-latency voice automation, LLM evaluation harnesses, and full-stack applications. My work combines probabilistic AI with deterministic engineering, measurable evaluation, and safety guardrails.
             </p>
 
-            {/* Secondary Spain Direction Copy */}
+            {/* Secondary Direction Copy */}
             <p className="text-body text-[#5A738E] border-l-2 border-[#B98945] pl-4 font-normal">
-              Currently building from Bengaluru while working toward an AI engineering career in Spain and the European technology market.
+              AI Evaluator &amp; Researcher at Mercor · Meta Global AI Hackathon Top 50 Worldwide · IEEE GenAI Challenge Top 25 (2026) · Available immediately for global remote roles (US, EU, Spain).
             </p>
 
             {/* CTAs */}
             <div className="pt-2 flex flex-wrap items-center gap-4">
               <Link href="/projects" className="btn-primary">
-                <span>Explore All 5 Projects</span>
+                <span>Explore All 10 Projects</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
 

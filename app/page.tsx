@@ -5,7 +5,7 @@ import { MetricsBand } from "@/components/metrics/MetricsBand";
 import { Footer } from "@/components/footer/Footer";
 import { projectsData } from "@/data/projects";
 import { skillCategoriesData } from "@/data/skills";
-import { ArrowRight, ShieldCheck, Cpu } from "lucide-react";
+import { ArrowRight, ShieldCheck, Cpu, ExternalLink } from "lucide-react";
 
 export default function Home() {
   return (
@@ -64,7 +64,7 @@ export default function Home() {
                 </h2>
               </div>
               <Link href="/projects" className="btn-primary text-xs py-2 px-4">
-                <span>View All 5 Projects &amp; Architecture</span>
+                <span>View All 10 Projects &amp; Architecture</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -79,7 +79,7 @@ export default function Home() {
                   <div className="space-y-3">
                     <div className="flex items-center justify-between">
                       <span className="font-mono text-xs text-[#B98945] font-bold px-2 py-0.5 bg-[#B98945]/10 rounded border border-[#B98945]/20">
-                        0{project.number}
+                        {project.number}
                       </span>
                       <span className="text-[10px] font-mono text-[#5A738E] uppercase tracking-wider font-semibold">SYSTEM CASE STUDY</span>
                     </div>
@@ -103,13 +103,26 @@ export default function Home() {
                       ))}
                     </div>
 
-                    <Link
-                      href={`/projects/${project.slug}`}
-                      className="inline-flex items-center gap-2 text-xs font-mono font-bold text-[#12375F] group-hover:text-[#B98945] transition-colors uppercase tracking-wider"
-                    >
-                      <span>VIEW CASE STUDY</span>
-                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
-                    </Link>
+                    <div className="flex items-center justify-between gap-2">
+                      <Link
+                        href={`/projects/${project.slug}`}
+                        className="inline-flex items-center gap-2 text-xs font-mono font-bold text-[#12375F] group-hover:text-[#B98945] transition-colors uppercase tracking-wider"
+                      >
+                        <span>VIEW CASE STUDY</span>
+                        <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                      </Link>
+                      {project.demoUrl && (
+                        <a
+                          href={project.demoUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 text-[11px] font-mono font-semibold text-[#B98945] hover:underline"
+                        >
+                          <span>Live</span>
+                          <ExternalLink className="w-3 h-3" />
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </div>
               ))}

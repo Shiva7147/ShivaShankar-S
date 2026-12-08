@@ -5,83 +5,70 @@ export type SkillCategory = {
 
 export const skillCategoriesData: SkillCategory[] = [
   {
-    title: "AI & LLM Engineering",
+    title: "AI Systems & Evals",
     skills: [
-      "Retrieval-Augmented Generation (RAG)",
-      "LangChain LCEL",
-      "LangGraph ReAct Agents",
-      "Tool Calling & Tool Design",
-      "System Prompt Design",
-      "Multi-Model Routing",
-      "LLM Evaluation (LLM-as-Judge + Rules)",
-      "AI Guardrails & Safety Escalation"
+      "LangGraph ReAct & State Machines",
+      "Hybrid RAG (BM25 + Dense + RRF)",
+      "PyTorch, vLLM & Dynamic Batching",
+      "HuggingFace (PEFT, LoRA, TRL)",
+      "RLHF / DPO & Selective Unlearning",
+      "DeepEval, RAGAS & Automated Evals",
+      "Deterministic Guardrails & Refusal Layers",
+      "Multi-Model & Tool-Calling Routing"
     ]
   },
   {
-    title: "Models & Retrieval",
+    title: "Languages & Backend",
     skills: [
-      "OpenAI API (GPT-4o/o1)",
-      "Google Gemini (2.0 Flash/Pro)",
-      "Anthropic Claude 3.5",
-      "OpenRouter Multi-Model Routing",
-      "Hugging Face Embeddings (all-MiniLM)",
-      "ChromaDB Vector Store",
-      "FAISS Indexing",
-      "Semantic Retrieval & Reranking"
+      "Python (AsyncIO, FastAPI)",
+      "TypeScript & Node.js (Fastify)",
+      "C++ & SQL",
+      "PostgreSQL (pgvector, Supabase)",
+      "MongoDB (Certified) & ChromaDB",
+      "Redis & Celery",
+      "WebSockets & gRPC",
+      "Microservices & REST APIs"
     ]
   },
   {
-    title: "Backend Engineering",
+    title: "Infra, Voice & Frontend",
     skills: [
-      "Python 3.11+",
-      "FastAPI",
-      "Node.js",
-      "Fastify",
-      "REST APIs & OpenAPI",
-      "PostgreSQL",
-      "Supabase",
-      "Firebase Firestore"
+      "Docker & Kubernetes",
+      "AWS (EC2, S3) & GCP",
+      "GitHub Actions & Linux",
+      "Twilio Voice PSTN & ElevenLabs TTS",
+      "Google Gemini 2.0 & OpenAI APIs",
+      "Next.js (App Router) & React",
+      "Tailwind CSS & PWA",
+      "Baseten & Modal Serverless Inference"
     ]
   },
   {
-    title: "Frontend & Product",
+    title: "Certifications & Honors",
     skills: [
-      "Next.js (App Router)",
-      "React 19",
-      "TypeScript",
-      "JavaScript (ESNext)",
-      "Tailwind CSS",
-      "Recharts Data Viz",
-      "Progressive Web Apps (PWA)",
-      "Responsive Product Interfaces"
-    ]
-  },
-  {
-    title: "Automation & Infrastructure",
-    skills: [
-      "n8n Workflow Engine",
-      "Apify Web Scraping",
-      "Twilio Voice API",
-      "Railway Cloud Hosting",
-      "Vercel Deployment",
-      "Docker Containerization",
-      "Git & GitHub Actions",
-      "Workflow Orchestration"
+      "IBM Certified AI Engineer",
+      "MongoDB Certified",
+      "Meta Global AI Hackathon Top 50",
+      "IEEE GenAI Challenge Top 25 (2026)",
+      "NASA Space Apps 2026 Shortlisted",
+      "CodeZen India 2026 Round 2"
     ]
   }
 ];
 
 export const currentlyExploring = [
-  "Multi-agent LangGraph architectures",
-  "Langfuse tracing & observability",
-  "Google Cloud Run deployment",
-  "MLOps foundation pipelines",
-  "Production AI monitoring & drift detection"
+  "Multi-GPU vLLM & dynamic batching throughput",
+  "Programmatic CoT verification & RLHF/DPO rubrics",
+  "Edge-to-cloud cyber-physical ML safety gates",
+  "Deterministic LLM refusal & schema guardrails",
+  "Hybrid BM25 + dense vector retrieval with RRF"
 ];
 
 export const techMatrixData = [
-  { name: "AthleteIQ", tech: ["Python", "LangChain", "LangGraph", "ChromaDB", "Hugging Face", "OpenRouter", "LLM-as-Judge"] },
-  { name: "AI Receptionist", tech: ["Next.js", "TypeScript", "Node.js", "Fastify", "Supabase", "Twilio Voice", "Gemini", "Railway"] },
-  { name: "Alpha Lead Engine", tech: ["Next.js", "FastAPI", "Supabase", "OpenAI", "n8n", "Apify", "Docker", "Tailwind CSS"] },
-  { name: "Reframe", tech: ["Next.js", "TypeScript", "Gemini", "Firebase", "Recharts", "Tailwind CSS", "Vercel"] }
+  { name: "AthleteIQ", tech: ["Python", "LangGraph", "Hybrid RAG", "ChromaDB", "RRF", "FastAPI", "Automated Evals"] },
+  { name: "OmniInspect AI", tech: ["Python", "Edge Isolation Forest", "Computer Vision", "Meta Open Weights", "Baseten", "Modal"] },
+  { name: "Alpha Studi0", tech: ["Next.js", "TypeScript", "Fastify", "Supabase", "Twilio PSTN", "Gemini 2.0", "ElevenLabs"] },
+  { name: "Alpha Lead Engine", tech: ["Python", "FastAPI", "Docker", "PostgreSQL", "Pandas", "n8n", "Next.js"] },
+  { name: "Echoes of Metal", tech: ["React 18", "Vite", "Web Audio API", "NASA PDS", "JPL HORIZONS", "1D VAE"] },
+  { name: "Kalai Pechu", tech: ["Next.js", "TypeScript", "Wispr Flow", "Gemini", "ONDC Beckn", "Docker"] }
 ];

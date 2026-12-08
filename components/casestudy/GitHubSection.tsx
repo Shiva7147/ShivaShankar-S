@@ -46,7 +46,7 @@ export function GitHubSection({ project }: { project: Project }) {
               <div className="flex items-center gap-3 mb-3">
                 <Github className="w-5 h-5 text-[#B98945]" />
                 <span className="font-mono font-semibold text-[#FFFEFA] text-base">
-                  Shiva7147 / {project.slug}
+                  {project.githubUrl.replace("https://github.com/", "").replace("/", " / ")}
                 </span>
               </div>
               <p className="text-small text-[#CBD5E1] max-w-xl leading-relaxed">{project.summary}</p>

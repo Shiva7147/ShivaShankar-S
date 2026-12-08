@@ -3,10 +3,10 @@
 import React, { useState, useEffect, useRef } from "react";
 
 const metrics = [
-  { value: 4, suffix: "+", label: "Production AI systems" },
-  { value: 95, suffix: "%", label: "Evaluated AthleteIQ accuracy" },
-  { value: 6, suffix: "", label: "Focused AI modules in Alpha Lead Engine" },
-  { value: 1, suffix: "", label: "IEEE GenAI Challenge final round" }
+  { value: 10, suffix: "+", label: "Production & Hackathon AI Systems" },
+  { value: 95, suffix: "%", label: "AthleteIQ 2,000-Case Eval Accuracy" },
+  { value: 50, suffix: "", label: "Top 50 Worldwide · Meta Global AI" },
+  { value: 25, suffix: "", label: "Top 25 Worldwide · IEEE GenAI 2026" }
 ];
 
 export function MetricsBand() {

@@ -158,6 +158,111 @@ export function SimplifiedVisualFlow({ projectSlug, isDarkTheme = false }: Props
           </div>
         );
 
+      case "omni-inspect-ai":
+        return (
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <div className={`p-3 rounded-lg ${subCardBg} space-y-1`}>
+              <span className="font-mono text-[10px] text-[#DC2626] font-bold block">1. EDGE BREAKER</span>
+              <div className="font-sans font-bold text-xs leading-tight">Isolation Forest</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>Sub-2ms Cutoff</div>
+            </div>
+            <div className={`p-3 rounded-lg ${subCardBg} border-l-2 border-l-[#DC2626] space-y-1`}>
+              <span className="font-mono text-[10px] text-[#DC2626] font-bold block">2. CLOUD VISION</span>
+              <div className="font-sans font-bold text-xs leading-tight">Meta Open Weights</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>Baseten / Modal</div>
+            </div>
+            <div className={`p-3 rounded-lg ${subCardBg} space-y-1`}>
+              <span className="font-mono text-[10px] text-[#059669] font-bold block">3. NETLIST GATE</span>
+              <div className="font-sans font-bold text-xs leading-tight">CAD Diff Verify</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>Top 50 Worldwide</div>
+            </div>
+          </div>
+        );
+
+      case "echoes-of-metal":
+        return (
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <div className={`p-3 rounded-lg ${subCardBg} space-y-1`}>
+              <span className="font-mono text-[10px] text-[#0EA5E9] font-bold block">1. NASA PDS</span>
+              <div className="font-sans font-bold text-xs leading-tight">Mission Archives</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>JPL HORIZONS</div>
+            </div>
+            <div className={`p-3 rounded-lg ${subCardBg} border-l-2 border-l-[#0EA5E9] space-y-1`}>
+              <span className="font-mono text-[10px] text-[#0EA5E9] font-bold block">2. LIGHT DELAY</span>
+              <div className="font-sans font-bold text-xs leading-tight">Relativistic D/c</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>1.28s to ~23h</div>
+            </div>
+            <div className={`p-3 rounded-lg ${subCardBg} space-y-1`}>
+              <span className="font-mono text-[10px] text-[#B98945] font-bold block">3. SONIFICATION</span>
+              <div className="font-sans font-bold text-xs leading-tight">Web Audio API</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>NASA Shortlisted</div>
+            </div>
+          </div>
+        );
+
+      case "kalai-pechu":
+        return (
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <div className={`p-3 rounded-lg ${subCardBg} space-y-1`}>
+              <span className="font-mono text-[10px] text-[#10B981] font-bold block">1. VOICE INPUT</span>
+              <div className="font-sans font-bold text-xs leading-tight">45s Regional Note</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>Bandpass Filter</div>
+            </div>
+            <div className={`p-3 rounded-lg ${subCardBg} border-l-2 border-l-[#10B981] space-y-1`}>
+              <span className="font-mono text-[10px] text-[#10B981] font-bold block">2. EXTRACTION</span>
+              <div className="font-sans font-bold text-xs leading-tight">Wispr + Gemini</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>Zero Keyboard</div>
+            </div>
+            <div className={`p-3 rounded-lg ${subCardBg} space-y-1`}>
+              <span className="font-mono text-[10px] text-[#B98945] font-bold block">3. CATALOG</span>
+              <div className="font-sans font-bold text-xs leading-tight">ONDC Beckn JSON</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>60s Storefront</div>
+            </div>
+          </div>
+        );
+
+      case "verity":
+        return (
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <div className={`p-3 rounded-lg ${subCardBg} space-y-1`}>
+              <span className="font-mono text-[10px] text-[#6366F1] font-bold block">1. AST SCANNER</span>
+              <div className="font-sans font-bold text-xs leading-tight">Rule Engine</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>&lt;10ms Pre-Check</div>
+            </div>
+            <div className={`p-3 rounded-lg ${subCardBg} border-l-2 border-l-[#6366F1] space-y-1`}>
+              <span className="font-mono text-[10px] text-[#6366F1] font-bold block">2. CITATION</span>
+              <div className="font-sans font-bold text-xs leading-tight">Bitap Fuzzy Match</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>Zero Hallucination</div>
+            </div>
+            <div className={`p-3 rounded-lg ${subCardBg} space-y-1`}>
+              <span className="font-mono text-[10px] text-[#059669] font-bold block">3. REMEDIATION</span>
+              <div className="font-sans font-bold text-xs leading-tight">1-Click Diffs</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>29/29 Tests Pass</div>
+            </div>
+          </div>
+        );
+
+      case "byzmed-graph":
+        return (
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <div className={`p-3 rounded-lg ${subCardBg} space-y-1`}>
+              <span className="font-mono text-[10px] text-[#0D9488] font-bold block">1. MANUSCRIPTS</span>
+              <div className="font-sans font-bold text-xs leading-tight">Greek Corpora</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>Entity Extraction</div>
+            </div>
+            <div className={`p-3 rounded-lg ${subCardBg} border-l-2 border-l-[#0D9488] space-y-1`}>
+              <span className="font-mono text-[10px] text-[#0D9488] font-bold block">2. ONTOLOGIES</span>
+              <div className="font-sans font-bold text-xs leading-tight">MeSH &amp; ICD-11</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>Target Crosswalk</div>
+            </div>
+            <div className={`p-3 rounded-lg ${subCardBg} space-y-1`}>
+              <span className="font-mono text-[10px] text-[#B98945] font-bold block">3. LINKED DATA</span>
+              <div className="font-sans font-bold text-xs leading-tight">FAIR JSON-LD</div>
+              <div className={`text-[11px] font-mono ${subtextColor} leading-tight`}>ETHCSTWIN</div>
+            </div>
+          </div>
+        );
+
       default:
         return null;
     }

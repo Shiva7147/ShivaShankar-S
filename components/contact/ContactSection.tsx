@@ -20,13 +20,13 @@ export function ContactSection() {
 
           {/* Supporting Copy */}
           <p className="text-lead text-[#12375F] max-w-2xl mx-auto">
-            I am open to conversations about AI Engineering, applied AI products, LLM applications, intelligent automation, remote collaboration, and opportunities in Spain.
+            I am open to conversations about AI Engineering, agentic systems, LLM evaluation, voice AI, and global remote or onsite opportunities across the US, EU, and Spain.
           </p>
 
           {/* Location & Availability Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#F6F3EC] border border-[rgba(10,39,71,0.12)] text-xs font-mono text-[#0A2747]">
             <MapPin className="w-3.5 h-3.5 text-[#B98945]" />
-            <span>Bengaluru, India · Open to remote work and relocation to Spain</span>
+            <span>Bengaluru, India · Open to Global Remote (US / EU / Spain) &amp; Onsite</span>
           </div>
 
           {/* Cross Border Collaboration SVG */}

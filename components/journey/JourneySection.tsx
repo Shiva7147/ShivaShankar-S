@@ -56,7 +56,7 @@ export function JourneySection() {
                 {item.highlight && (
                   <div className="mt-3 p-3 rounded bg-[#FFFEFA] border border-[#B98945]/30 inline-flex items-center gap-2 text-xs font-mono text-[#0A2747]">
                     <MapPin className="w-3.5 h-3.5 text-[#B98945]" />
-                    <span>Target Market Focus: Spain & Wider European AI Ecosystem</span>
+                    <span>Target Focus: Global Remote AI Engineering (US / EU / Spain) &amp; Onsite</span>
                     <ArrowRight className="w-3.5 h-3.5 text-[#B98945]" />
                   </div>
                 )}
